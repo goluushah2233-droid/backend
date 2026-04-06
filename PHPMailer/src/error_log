@@ -1,0 +1,8 @@
+[18-Oct-2025 05:42:19 UTC] PHP Fatal error:  Uncaught Error: Interface "PHPMailer\PHPMailer\OAuthTokenProvider" not found in /home/complet1/public_html/PHPMailer/src/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/complet1/public_html/PHPMailer/src/OAuth.php on line 36
+[19-Oct-2025 14:39:26 UTC] PHP Fatal error:  Uncaught Error: Interface "PHPMailer\PHPMailer\OAuthTokenProvider" not found in /home/complet1/public_html/PHPMailer/src/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/complet1/public_html/PHPMailer/src/OAuth.php on line 36
